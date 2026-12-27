@@ -92,21 +92,18 @@
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshay2001git&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=akshay2001git&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshay2001git&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+![](https://github-readme-stats.shion.dev/api?username=akshay2001git&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=akshay2001git&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=akshay2001git&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
 
 ## 🏆 GitHub Trophies
 
+![](https://github-profile-trophy.vercel.app/?username=akshay2001git&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=akshay2001git&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" />
+  <img width="660" src="https://user-images.githubusercontent.com/6661165/93725426-2c289e80-fbea-11ea-96a4-f6490ccf2126.png">
 </p>
 
 ---
