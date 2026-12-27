@@ -1,9 +1,9 @@
 # 💫 Hello Folks👋,
 
-### 🚀 DevOps Engineer | Cloud Engineer | Site Reliability Engineer (SRE)
+<h2> DevOps Engineer | Cloud Engineer | Site Reliability Engineer (SRE)</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Azure+%7C+GCP;Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+Ansible+%7C+ArgoCD;Automating+Infrastructure+%26+Deployments" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Azure+%7C+GCP;Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+Ansible+%7C+ArgoCD;Automating+Infrastructure+%26+Deployments" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -86,9 +86,10 @@
 
 | Project | Technologies |
 |---|---|
-| AWS Infrastructure Automation | AWS, Terraform, Ansible |
+| Motor / Health Insurance | AWS, Linux, Jenkins, Maven, Java, Micro-Services, Docker, K8s, Terraform, Ansible, Nginx, Grafana, MySQL, ArgoCD|
+| BajajMall E-commerce Project | AWS, Linux, Git, Maven, Jenkins,Java, Micro-Services, Docker, K8s, Terraform, Ansible, Nginx, Grafana, MySQL, S3, EBS/EFS, Grafana|
 | CI/CD Pipeline Automation | Jenkins, GitHub, Maven, Docker |
-| Kubernetes Voting Application | Docker, Kubernetes, YAML |
+| Online Voting Application | AWS, Linux, Git, Maven, Jenkins, Docker, Kubernetes, YAML, Bash, Java, HTML/CSS |
 | GitOps Deployment | Kubernetes, ArgoCD |
 | Monitoring & Observability | Prometheus, Grafana |
 
@@ -114,9 +115,9 @@
 
 ## 🐍 Contribution Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/akshay2001git/akshay2001git/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ---
 
