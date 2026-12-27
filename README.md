@@ -7,7 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0369A1&height=150&section=header&text=Cloud%20%7C%20DevOps%20%7C%20Automation&fontSize=25&fontColor=00D9FF&animation=fadeIn" />
+  <img
+    src="https://raw.githubusercontent.com/akshay2001git/akshay2001git/main/akshay_banner.jpeg"
+    alt="Akshay Chopde - DevOps Engineer"
+    width="100%"
+  />
 </p>
 
 ---
