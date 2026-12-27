@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Akshay Chopde
+# 💫 Hello Folks👋,
 
 ### 🚀 DevOps Engineer | Cloud Engineer | Site Reliability Engineer (SRE)
 
@@ -19,10 +19,10 @@
 ## 👨‍💻 About Me
 
 - 🔭 Working on **Insurance & E-commerce Domain Projects**
-- ☁️ Interested in **AWS, Azure, GCP & Cloud Infrastructure**
-- ⚙️ Passionate about **CI/CD, Infrastructure as Code & Automation**
-- 🐳 Working with **Docker, Kubernetes, Jenkins & Terraform**
-- 📊 Interested in **Monitoring, Observability & SRE**
+- ☁️ Worked With Multi-cloud Platform Like **AWS, GCP , Azure & Cloud**
+- ⚙️ Passionate about **CI/CD, Infrastructure as Code , Automation Task & Troubleshooting Issues**
+- 🐳 Working with **Ansible , Docker, Kubernetes, Jenkins & Terraform**
+- 📊 Worked on **Monitoring, Observability Tools Like Grafana , prometheus , Cloud Watch**
 - 🌱 Continuously learning cloud-native technologies.
 - 📫 Email: **akshayvchopde@gmail.com**
 - ⚡ Fun Fact: I Love Tech and Tech Loves Me!
