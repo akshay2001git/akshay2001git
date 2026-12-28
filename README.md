@@ -74,7 +74,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Exp-5%2B%20Yrs-DC143C?style=for-the-badge&logo=github" />&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Role-Sr%20DevOps%20Engineer-DC143C?style=for-the-badge&logo=devops" />&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Role-Sr%20DevOps%20Engineer-DC143C?style=for-the-badge&logo=devops" />&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Domain-Cloud%20%26%20DevOps-DC143C?style=for-the-badge&logo=amazonaws" />
 </p>
 
